@@ -99,10 +99,14 @@ layer's `cite` uses these fields:
 | `source_url` | official download or landing page | |
 | `retrieved_at` | `'2026-11-27'` | the date **we** downloaded it |
 | `license` | `'CC BY 4.0'` | shown in the card and the map credit |
-| `type` | `'article'`, `'webpage'` | default is a data set |
+| `type` | `'article'`, `'webpage'`, `'news'` | default is a data set |
+| `published` | `'2026-08-12'` | for `type: 'news'`: the article's date; `publisher` is the outlet (shown in italics) |
 | `journal`, `volume`, `issue`, `pages`, `doi` | | for journal articles: cite the original article, not a site that shows it |
 | `attribution` | `'HydroRIVERS v1.0 (Lehner & Grill, 2013)'` | optional shorter credit for the map |
 | `citation` | | optional: a hand-written APA citation that replaces the generated one |
+
+A layer built from several sources (e.g. a list compiled from news reports) can set `cite` to an **array** of these
+objects; each one becomes its own reference.
 
 When `publication_year` is unknown the citation shows `(n.d.)` and a "Retrieved … from URL" date, as APA recommends.
 **Don't guess** years, titles or licenses; leave them out until they're confirmed.

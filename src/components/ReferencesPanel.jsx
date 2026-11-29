@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import Citation from './Citation'
 import SlidePanel, { Section } from './SlidePanel'
 import { useI18n } from '../i18n'
-import { citationText } from '../lib/cite'
+import { citationText, citesOf } from '../lib/cite'
 
 export default function ReferencesPanel({ layers, open, onClose }) {
   const i18n = useI18n()
@@ -11,9 +11,11 @@ export default function ReferencesPanel({ layers, open, onClose }) {
     const byText = new Map()
     const missing = []
     for (const l of layers.filter(l => l.file)) {
-      const text = citationText(l.cite, i18n)
-      if (!text) missing.push(l)
-      else if (!byText.has(text)) byText.set(text, l.cite)
+      const texts = citesOf(l.cite)
+        .map(c => [citationText(c, i18n), c])
+        .filter(([text]) => text)
+      if (!texts.length) missing.push(l)
+      for (const [text, c] of texts) if (!byText.has(text)) byText.set(text, c)
     }
     const cited = [...byText].sort(([a], [b]) => a.localeCompare(b, i18n.lang)).map(([text, cite]) => ({ text, cite }))
     return { cited, missing }

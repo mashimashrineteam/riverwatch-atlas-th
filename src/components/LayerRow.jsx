@@ -3,6 +3,7 @@ import { ChevronDown, ChevronLeft, ChevronRight, ListTree } from 'lucide-react'
 import { useI18n } from '../i18n'
 import { categoriesOf } from '../lib/categories'
 import { featureCount } from '../lib/geo'
+import { citesOf } from '../lib/cite'
 import LayerKey from './LayerKey'
 
 const tintOf = (on, color) =>
@@ -64,7 +65,7 @@ function Subcategories({ layer, onChange }) {
 
 export default function LayerRow({ layer, active, onChange, onReadMore }) {
   const { t, tr } = useI18n()
-  const preview = tr(layer.note) || tr(layer.cite?.creator)
+  const preview = tr(layer.note) || tr(citesOf(layer.cite)[0]?.creator)
   return (
     <li
       className={`card cursor-pointer transition-colors ${active ? 'ring-1 ring-ink' : ''} ${layer.visible ? '' : 'text-muted hover:border-faint'}`}
@@ -117,7 +118,7 @@ export function FamilyRow({ family, active, onChange, onReadMore }) {
     if (box.current) box.current.indeterminate = some && !all
   }, [some, all])
   const setAll = visible => children.forEach(c => onChange(c.id, { visible }))
-  const preview = tr(family.note) || tr(family.cite?.creator)
+  const preview = tr(family.note) || tr(citesOf(family.cite)[0]?.creator)
   return (
     <li
       className={`card cursor-pointer transition-colors ${active ? 'ring-1 ring-ink' : ''} ${some ? '' : 'text-muted hover:border-faint'}`}

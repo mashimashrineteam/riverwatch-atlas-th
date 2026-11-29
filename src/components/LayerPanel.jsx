@@ -4,16 +4,17 @@ import Citation from './Citation'
 import SlidePanel, { Section } from './SlidePanel'
 import { useI18n } from '../i18n'
 import { featureCount } from '../lib/geo'
-import { citationText } from '../lib/cite'
+import { citationText, citesOf } from '../lib/cite'
 
 export default function LayerPanel({ layer, open, onClose }) {
   const i18n = useI18n()
   const { t, tr, date, num } = i18n
   const members = layer?.children ?? (layer ? [layer] : [])
-  const cites = [...new Map(members.map(m => [citationText(m.cite, i18n) || m.id, m.cite])).values()]
-  const licenses = [...new Set(members.map(m => m.cite?.license).filter(Boolean))].join(', ')
-  const retrieved = members
-    .map(m => m.cite?.retrieved_at)
+  const memberCites = members.flatMap(m => citesOf(m.cite).map((c, i) => [citationText(c, i18n) || `${m.id}#${i}`, c]))
+  const cites = [...new Map(memberCites).values()]
+  const licenses = [...new Set(cites.map(c => c.license).filter(Boolean))].join(', ')
+  const retrieved = cites
+    .map(c => c.retrieved_at)
     .filter(Boolean)
     .sort()
     .pop()
