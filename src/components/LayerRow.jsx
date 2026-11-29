@@ -77,6 +77,9 @@ export default function LayerRow({ layer, active, onChange, onReadMore }) {
         <input
           type="checkbox"
           title={t(layer.visible ? 'hide' : 'show')}
+          aria-label={t('toggleLayer')
+            .replace('{action}', t(layer.visible ? 'hide' : 'show'))
+            .replace('{name}', tr(layer.name))}
           checked={layer.visible}
           onChange={e => onChange({ visible: e.target.checked })}
         />
@@ -94,6 +97,7 @@ export default function LayerRow({ layer, active, onChange, onReadMore }) {
           max="1"
           step="0.05"
           title={t('opacity')}
+          aria-label={`${t('opacity')}: ${tr(layer.name)}`}
           className="w-full accent-body"
           value={layer.opacity}
           onChange={e => onChange({ opacity: Number(e.target.value) })}
@@ -131,6 +135,9 @@ export function FamilyRow({ family, active, onChange, onReadMore }) {
           ref={box}
           type="checkbox"
           title={t(some ? 'hide' : 'show')}
+          aria-label={t('toggleLayer')
+            .replace('{action}', t(some ? 'hide' : 'show'))
+            .replace('{name}', tr(family.name))}
           checked={all}
           onChange={() => setAll(!all)}
         />

@@ -37,7 +37,7 @@ export default function Timeline({ layer, onRound, onClose }) {
   }, [layer.data, rounds, index])
 
   return (
-    <section className="floating pointer-events-auto w-full max-w-3xl space-y-2 p-3 text-xs">
+    <section className="floating pointer-events-auto w-full max-w-3xl space-y-2 p-3 text-xs" aria-label={t('wqiTitle')}>
       <div className="flex items-center gap-3">
         <button
           className="btn-secondary px-2"
@@ -52,11 +52,12 @@ export default function Timeline({ layer, onRound, onClose }) {
           <p className="whitespace-nowrap text-sm font-semibold">
             {label(rounds[index])} · {t('round')} {rounds[index].round}/{rounds[index].year}
           </p>
+          <p className="text-faint">{t('wqiNote')}</p>
         </div>
         <ul className="flex flex-wrap justify-end gap-x-3 gap-y-1">
           {[...counts].map(([c, n]) => (
             <li key={c.color} className="flex items-center gap-1">
-              <span className="size-2.5 rounded-full" style={{ background: c.color }} />
+              <span className="size-2.5 rounded-full" style={{ background: c.color }} aria-hidden="true" />
               {tr(c.name)}
               <span className="count">{num(n)}</span>
             </li>
@@ -85,6 +86,7 @@ export default function Timeline({ layer, onRound, onClose }) {
           <button
             key={r.key}
             className={`tabular-nums hover:text-ink ${i === index ? 'font-semibold text-ink' : ''}`}
+            aria-pressed={i === index}
             onClick={() => {
               setPlaying(false)
               onRound(i)

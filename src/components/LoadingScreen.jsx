@@ -14,6 +14,14 @@ export default function LoadingScreen({ ready, done, loaded, total, onChoose }) 
       <p className="font-semibold text-ink">RiverWatch Atlas TH</p>
       {ready ? (
         <div className="animate-fade-in flex flex-col items-center gap-3">
+          <section className="max-w-md border border-line p-3 text-left" aria-labelledby="about-map-title">
+            <h2 id="about-map-title" className="eyebrow mb-1">
+              {t('aboutMapTitle')}
+            </h2>
+            <p className="text-body">{t('aboutMap')}</p>
+            <h2 className="eyebrow mt-3 mb-1">{t('wqiNoteTitle')}</h2>
+            <p className="text-body">{t('wqiNoteLong')}</p>
+          </section>
           <p className="max-w-sm text-center text-body">{t('tourPrompt')}</p>
           <div className="flex flex-wrap justify-center gap-2">
             <button className="btn-primary" onClick={() => onChoose('tour')}>
@@ -32,7 +40,14 @@ export default function LoadingScreen({ ready, done, loaded, total, onChoose }) 
             <LoaderCircle className="size-4 animate-spin" aria-hidden="true" />
             {t('loadingMap')}
           </p>
-          <div className="h-1 w-56 overflow-hidden bg-line">
+          <div
+            className="h-1 w-56 overflow-hidden bg-line"
+            role="progressbar"
+            aria-label={t('loadingProgress')}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={pct}
+          >
             <div className="h-full bg-ink transition-[width] duration-300" style={{ width: `${pct}%` }} />
           </div>
           <p className="subtle tabular-nums">

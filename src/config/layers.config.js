@@ -405,8 +405,8 @@ export default [
       retrieved_at: '2026-11-27',
     },
     methodology: {
-      th: 'อ่านพิกัดละติจูด/ลองจิจูด (WGS 84) จากแหล่งข้อมูล แล้วแสดงผลเป็นจุดโดยไม่ได้แปลงข้อมูลเพิ่มเติม มีทั้งสิ้น 841 จุด มาจาก Stimson Center/Planet Labs 751 จุด Shan Human Rights Foundation 89 จุด และไม่ระบุแหล่ง 1 จุด (ตามคอลัมน์ Source)',
-      en: 'Latitude/longitude (WGS 84) read from the source and shown as points without further processing. 841 points in total: 751 from Stimson Center/Planet Labs, 89 from the Shan Human Rights Foundation and 1 without a source (per the Source column).',
+      th: 'อ่านพิกัดละติจูด/ลองจิจูด (WGS 84) จากแหล่งข้อมูล แล้วแสดงผลเป็นจุดโดยไม่ได้แปลงข้อมูลเพิ่มเติม มีทั้งสิ้น 841 จุด มาจาก Stimson Center/Planet Labs 751 จุด Shan Human Rights Foundation 89 จุด (87 + 1 + 1 จากรายงาน 3 ฉบับ) และไม่ระบุแหล่ง 1 จุด (ตามคอลัมน์ Source)',
+      en: 'Latitude/longitude (WGS 84) read from the source and shown as points without further processing. 841 points in total: 751 from Stimson Center/Planet Labs, 89 from the Shan Human Rights Foundation (87 + 1 + 1 from three reports) and 1 without a source (per the Source column).',
     },
   },
 
@@ -454,12 +454,15 @@ export default [
         pulp: { th: 'เยื่อกระดาษ', en: 'Pulp & paper' },
       },
     },
-    name: { th: 'โรงงานที่อาจปล่อยสารพิษ (กรอ.)', en: 'Factories with toxic-release risk (DIW)' },
+    name: { th: 'โรงงานประเภทที่เกี่ยวข้องกับสารเคมี (กรอ.)', en: 'Factories in chemical-related categories (DIW)' },
     group: 'sources',
     file: 'factories-2026-diw.points.csv',
     color: '#690d33',
     visible: false,
-    note: { th: 'บริเวณนิคมอุตสาหกรรมเป็นพื้นที่ที่มีความเป็นไปได้ที่จะเกิดการปนเปื้อนของสารพิษ', en: '' },
+    note: {
+      th: 'โรงงานที่ได้รับอนุญาตซึ่งประเภทหรือกิจกรรมที่จดทะเบียนเกี่ยวข้องกับสารเคมี เช่น ชุบโลหะ ฟอกย้อม หรือบำบัดของเสีย บริเวณนิคมอุตสาหกรรมเป็นพื้นที่ที่อาจเกิดการปนเปื้อนได้ การอยู่ในชั้นข้อมูลนี้ไม่ใช่หลักฐานว่าโรงงานใดก่อมลพิษหรือกระทำผิด',
+      en: 'Licensed factories whose registered type or activity involves chemicals, such as metal plating, dyeing or waste treatment. Industrial areas are places where contamination could occur. Being in this layer is not evidence that any factory is polluting or breaking the law.',
+    },
     cite: {
       creator: {
         th: 'กรมโรงงานอุตสาหกรรม',
@@ -473,8 +476,8 @@ export default [
       retrieved_at: '2026-11-27',
     },
     methodology: {
-      th: 'รวมไฟล์รายภาคจากแหล่งข้อมูล คัดเฉพาะโรงงาน 7 ประเภทที่เกี่ยวข้องกับสารพิษในแหล่งน้ำ ได้แก่ โรงงานบำบัดของเสีย โลหะ เคมี สิ่งทอ อิเล็กทรอนิกส์ ปิโตรเลียม และเยื่อกระดาษ ตามประเภทและกิจกรรมของโรงงาน จากนั้นลบชื่อและที่อยู่ของโรงงานออก เนื่องจากยังไม่มีข้อมูลเปิดเผยว่าโรงงานใดอยู่ในรายชื่อโรงงานเถื่อน แต่ทุกโรงงานในชุดข้อมูลนี้มีกิจกรรมที่เกี่ยวข้องกับสารเคมี',
-      en: 'Regional files from the source merged and filtered to 7 factory categories linked to toxic substances in water (waste treatment, metal, chemical, textile, electronics, petroleum and pulp) by factory type and activity. Names and addresses were then removed, because there is no public information on which factories are on the illegal-factory list; every factory in this dataset has chemical-related activities.',
+      th: 'รวมไฟล์รายภาคจากแหล่งข้อมูล คัดเฉพาะโรงงาน 7 ประเภทที่เกี่ยวข้องกับสารพิษในแหล่งน้ำ ได้แก่ โรงงานบำบัดของเสีย โลหะ เคมี สิ่งทอ อิเล็กทรอนิกส์ ปิโตรเลียม และเยื่อกระดาษ ตามประเภทและกิจกรรมของโรงงาน จากนั้นลบชื่อและที่อยู่ของโรงงานออก การคัดเลือกอิงจากประเภทและกิจกรรมที่จดทะเบียนเท่านั้น ไม่ได้อิงจากผลตรวจวัดการปล่อยมลพิษหรือประวัติการกระทำผิด',
+      en: 'Regional files from the source merged and filtered to 7 factory categories linked to toxic substances in water (waste treatment, metal, chemical, textile, electronics, petroleum and pulp) by factory type and activity. Names and addresses were then removed. Selection is based only on registered type and activity, not on measured emissions or any record of violations.',
     },
   },
 
@@ -680,8 +683,8 @@ export default [
     color: '#0f766e',
     timeline: true,
     note: {
-      th: 'ดัชนีคุณภาพน้ำ (WQI) ของแต่ละจุดตรวจวัด ที่วัดประมาณ 4 ครั้งต่อปี เลื่อนแถบเวลาด้านล่างเพื่อดูการเปลี่ยนแปลง ข้อมูลโลหะหนักและสารหนูในชุดข้อมูลนี้ยังว่างอยู่',
-      en: 'Water Quality Index (WQI) per monitoring station, about 4 rounds a year. Slide the timeline at the bottom to see how it changes. Heavy-metal and arsenic columns in this dataset are still empty.',
+      th: 'ดัชนีคุณภาพน้ำ (WQI) ของแต่ละจุดตรวจวัด ที่วัดประมาณ 4 ครั้งต่อปี เลื่อนแถบเวลาด้านล่างเพื่อดูการเปลี่ยนแปลง ข้อมูลโลหะหนักและสารหนูในชุดข้อมูลนี้ยังว่างอยู่\n\nหมายเหตุเกี่ยวกับค่า WQI: แผนที่นี้มีการอ้างอิงค่าดัชนีคุณภาพน้ำ (WQI) ซึ่งใช้ประเมินคุณภาพน้ำผิวดินโดยรวม อย่างไรก็ตาม การคำนวณ WQI ไม่ได้ครอบคลุมการตรวจวัดสารหนู (Arsenic) โดยตรง ดังนั้น แม้แหล่งน้ำจะมีค่า WQI อยู่ในเกณฑ์ดี ก็ไม่ได้หมายความว่าจะปราศจากการปนเปื้อนของสารหนูหรือสารพิษชนิดอื่น ๆ',
+      en: 'Water Quality Index (WQI) per monitoring station, about 4 rounds a year. Slide the timeline at the bottom to see how it changes. Heavy-metal and arsenic columns in this dataset are still empty.\n\nA note on WQI: This map uses the Water Quality Index (WQI) to assess overall surface water quality. However, WQI is not calculated from arsenic measurements. A river with a good WQI is therefore not necessarily free of arsenic or other toxic substances.',
     },
     cite: {
       creator: {

@@ -34,6 +34,14 @@ export default function Story({ step, layers, onStep, onEnd }) {
         <div key={step} className="animate-fade-in space-y-1.5">
           <h2 className="text-base font-semibold">{tr(scene.title)}</h2>
           <p className="leading-relaxed text-body">{tr(scene.text)}</p>
+          {scene.source && (
+            <p className="text-xs text-faint">
+              {t('source')}:{' '}
+              <a className="link" href={scene.source.url} target="_blank" rel="noopener noreferrer">
+                {tr(scene.source.label)}
+              </a>
+            </p>
+          )}
         </div>
         {legend.length > 0 && (
           <ul
