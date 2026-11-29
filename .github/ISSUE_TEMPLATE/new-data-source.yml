@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        ชั้นข้อมูลควรช่วยติดตามเส้นทางการปนเปื้อนได้ในขั้นใดขั้นหนึ่ง ตั้งแต่ แหล่งกำเนิด → การเคลื่อนที่ → การตรวจวัด → การสัมผัส → ประชาชน
+        ชั้นข้อมูลควรช่วยติดตามเส้นทางการปนเปื้อนได้ในขั้นใดขั้นหนึ่ง ตั้งแต่ แหล่งกำเนิด → แหล่งที่อาจทำให้สารพิษเคลื่อนที่ → การตรวจวัด → การสัมผัส และแหล่งที่อาจแพร่กระจาย → ประชาชน / ประชากร
         A layer should help trace a contamination pathway: sources → transport → monitoring → exposure → population.
         See [data sources & licenses](https://github.com/mashimashrineteam/riverwatch-atlas-th/blob/main/docs/data-sources.md) for what we already use.
   - type: input
@@ -43,7 +43,7 @@ body:
         - แหล่งกำเนิด (Sources (mines, factories, waste))
         - การเคลื่อนที่ของสาร (Transport (rivers, canals, groundwater))
         - การตรวจวัด (Monitoring (water quality, sampling))
-        - การสัมผัส (Exposure (raw water, farms, food))
+        - การสัมผัส และแหล่งที่อาจแพร่กระจาย (Exposure (raw water, farms, food))
         - เกี่ยวข้องกับประชากร (Population)
   - type: textarea
     id: why
