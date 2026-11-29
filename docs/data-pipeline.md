@@ -59,7 +59,7 @@ Each script reads from `data/` and writes into `public/data/` (some go through a
 | `npm run data:aquifers` | `groundwater/zip/*.zip` (DGR, Hydrounit layer) | `data/aquifers.topo.json` → `tiles/aquifers-2026-dgr.pmtiles` |
 | `npm run data:mine-potential` | `dmr/mine_potential.geojson` (DMR) | `data/mine-potential.topo.json` → `tiles/mine-potential-2026-dmr.pmtiles`; adds `group` metal / energy / industrial |
 | `npm run data:fish-farms` | `fish-con/fish_prov*.json` | `data/fish-farms.points.csv` → `tiles/fish-freshwater-2026-ldd.pmtiles`, `tiles/fish-shrimp-2026-ldd.pmtiles` (clustered) |
-| `npm run data:factories` | `factory/*.csv` (DIW register) | `factories-2026-diw.points.csv`: 3,563 of 42,843 factories with toxic-release risk; **names and street addresses dropped** |
+| `npm run data:factories` | `factory/*.csv` (DIW register) | `factories-2026-diw.points.csv`: 3,563 of 42,843 factories in chemical-related categories; **names and street addresses dropped** |
 | `npm run data:water-quality` | `water-quality/*.xlsx` (PCD IWIS export) + `water-quality/stations.csv` | `water-quality-2026-pcd.geojson`: WQI per station per round; see [features](features.md#water-quality-timeline) |
 | `npm run data:news` | Google News RSS (no raw file) | `news.json`; normally run by the daily GitHub Action |
 | `npm run data:tiles` | the intermediate files above | all PMTiles + `tiles/meta.json`. `node scripts/tiles.mjs <name>` rebuilds one; `--meta-only` only rewrites `meta.json` (no Docker needed) |

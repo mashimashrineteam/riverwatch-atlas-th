@@ -57,7 +57,7 @@ data/ (ไฟล์ดิบ, git ไม่ติดตาม)  →  scripts/*.m
 | `npm run data:aquifers` | `groundwater/zip/*.zip` (ทบ. ชั้น Hydrounit) | `data/aquifers.topo.json` → `tiles/aquifers-2026-dgr.pmtiles` |
 | `npm run data:mine-potential` | `dmr/mine_potential.geojson` (ทธ.) | `data/mine-potential.topo.json` → `tiles/mine-potential-2026-dmr.pmtiles`; เพิ่ม `group` metal / energy / industrial |
 | `npm run data:fish-farms` | `fish-con/fish_prov*.json` | `data/fish-farms.points.csv` → `tiles/fish-freshwater-2026-ldd.pmtiles`, `tiles/fish-shrimp-2026-ldd.pmtiles` (จัดกลุ่มจุด) |
-| `npm run data:factories` | `factory/*.csv` (ทะเบียนโรงงาน กรอ.) | `factories-2026-diw.points.csv`: 3,563 จาก 42,843 โรงงานที่มีความเสี่ยงปล่อยสารพิษ **ตัดชื่อและที่อยู่ออก** |
+| `npm run data:factories` | `factory/*.csv` (ทะเบียนโรงงาน กรอ.) | `factories-2026-diw.points.csv`: 3,563 จาก 42,843 โรงงานประเภทที่เกี่ยวข้องกับสารเคมี **ตัดชื่อและที่อยู่ออก** |
 | `npm run data:water-quality` | `water-quality/*.xlsx` (IWIS ของ คพ.) + `water-quality/stations.csv` | `water-quality-2026-pcd.geojson`: WQI ต่อสถานีต่อรอบ ดู[ฟีเจอร์](features.th.md#แถบเวลาคุณภาพน้ำ) |
 | `npm run data:news` | Google News RSS (ไม่มีไฟล์ดิบ) | `news.json`; ปกติรันโดย GitHub Action รายวัน |
 | `npm run data:tiles` | ไฟล์ขั้นกลางด้านบน | PMTiles ทั้งหมด + `tiles/meta.json` `node scripts/tiles.mjs <name>` บิลด์ใหม่ทีละชุด `--meta-only` เขียนแค่ `meta.json` (ไม่ต้องใช้ Docker) |
