@@ -1,0 +1,36 @@
+# RiverWatch Atlas TH
+
+An open-source web map tracing where mine- and industry-sourced arsenic and heavy-metal contamination can reach
+people, food and water in Thailand: **sources → transport pathways → monitoring → exposure → population**.
+
+Built with Vite, React, Tailwind CSS, MapLibre GL and PMTiles. No backend: everything is served as static files.
+Thai first, with an English switch.
+
+- **Guided tour** of the crisis (5 scenes) or free exploration, chosen after the map has loaded
+- **Layer cards** with subcategories and sublayers, color keys and map icons, and a "Read more" card with an APA 7
+  citation and methodology for every layer
+- **Water quality timeline**: PCD's WQI for 523 monitoring stations across 7 rounds (2567–2569)
+- **News panel**: water pollution news from Google News, refreshed daily at build time
+- **Data sources & references** panel listing every dataset in APA 7
+
+```sh
+npm install
+npm run dev        # http://localhost:5173
+```
+
+## Documentation
+
+| Guide | For |
+|---|---|
+| [Getting started](docs/getting-started.md) | Run the map locally, project layout |
+| [Features](docs/features.md) | Tour, water quality timeline, news, references: how they work and how to edit them |
+| [Adding or editing a layer](docs/adding-a-layer.md) | `src/layers.config.js`: cards, sublayers, subcategories, icons, citations |
+| [Data pipeline](docs/data-pipeline.md) | Rebuilding map data from raw sources (Node scripts + tippecanoe in Docker) |
+| [Data sources & licenses](docs/data-sources.md) | Where every dataset comes from, under which terms, and how we cite it |
+| [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |
+
+Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+Code: [MIT](LICENSE). The datasets keep their own licenses; see [data sources](docs/data-sources.md).

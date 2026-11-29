@@ -1,0 +1,8 @@
+# Generated or third-party
+dist
+node_modules
+package-lock.json
+data
+public
+# Docs are written by hand; Prettier would reflow tables and wording
+*.md

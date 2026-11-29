@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+/* ── Palette ─────────────────────────────────────────────────────────────────────────────*/
+@theme inline {
+  --color-ink: var(--color-neutral-900); /* main text, active borders, hover */
+  --color-body: var(--color-neutral-700); /* long text (panel notes) */
+  --color-muted: var(--color-neutral-500); /* secondary text, previews */
+  --color-faint: var(--color-neutral-400); /* labels, counts, icon buttons */
+  --color-line: var(--color-neutral-200); /* borders */
+  --color-surface: var(--color-white); /* panel background */
+}
+
+@theme {
+  --animate-fade-in: fade-in 0.6s ease-out;
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+}
+
+/* ── Shared building blocks ──────────────────────────────────────────────────────────────*/
+@utility sidebar {
+  @apply overflow-y-auto border-r border-line bg-surface p-4;
+}
+@utility card {
+  @apply space-y-1.5 border border-line p-2.5;
+}
+@utility floating {
+  @apply border border-line bg-surface shadow;
+}
+@utility btn-primary {
+  @apply inline-flex items-center gap-1.5 border border-ink bg-ink px-3 py-1.5 text-surface hover:border-body hover:bg-body disabled:opacity-40;
+}
+@utility btn-secondary {
+  @apply inline-flex items-center gap-1.5 border border-line bg-surface px-3 py-1.5 text-ink hover:border-ink disabled:opacity-40 disabled:hover:border-line;
+}
+@utility field {
+  @apply border border-line bg-surface focus-within:border-ink;
+}
+@utility disclosure {
+  @apply flex cursor-pointer list-none items-center gap-1.5 select-none [&::-webkit-details-marker]:hidden;
+}
+@utility divider {
+  @apply border-t border-line;
+}
+@utility count {
+  @apply tabular-nums text-faint;
+}
+@utility check-row {
+  @apply flex cursor-pointer items-center gap-1.5;
+}
+@utility subtle {
+  @apply text-xs text-muted;
+}
+@utility eyebrow {
+  @apply text-xs uppercase tracking-wide text-faint;
+}
+@utility link {
+  @apply underline hover:text-ink;
+}
+@utility icon-btn {
+  @apply px-1 text-faint hover:text-ink;
+}
+
+@utility z-bottom-bar {
+  z-index: 800;
+}
+@utility z-story {
+  z-index: 900;
+}
+@utility z-panel {
+  z-index: 1000;
+}
+@utility z-loading {
+  z-index: 2000;
+}
+
+/* ── Map popups (MapLibre-generated HTML, so plain CSS is fine) ─────────────────────────────── */
+.maplibregl-popup-content th {
+  text-align: left;
+  padding-right: 0.75rem;
+  font-weight: 500;
+  color: var(--color-muted);
+}

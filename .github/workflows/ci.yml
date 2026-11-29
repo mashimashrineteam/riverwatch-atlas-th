@@ -1,0 +1,31 @@
+# Checks every push and pull request. Deployment itself is done by Cloudflare Pages' Git integration
+# (see docs/deployment.md), so this workflow needs no secrets.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Formatting (Prettier)
+        run: npm run format:check
+      - name: Bugs and React rules (ESLint, src/)
+        run: npm run lint
+      - name: Syntax-check build scripts
+        run: for f in scripts/*.mjs scripts/lib/*.js; do node --check "$f"; done
+      - run: npm run build
+      - name: Every deployed file under Cloudflare Pages' 25 MiB limit
+        run: npm run check:size

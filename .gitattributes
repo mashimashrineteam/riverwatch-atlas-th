@@ -1,0 +1,7 @@
+# Consistent line endings across Windows, macOS, Linux and CI
+* text=auto eol=lf
+# Binary map data and assets: never touch line endings or diff them as text
+*.pmtiles binary
+*.webp binary
+*.png binary
+*.pbf binary
