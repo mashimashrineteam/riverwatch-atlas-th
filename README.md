@@ -5,7 +5,7 @@
 # RiverWatch Atlas TH
 
 River Watch Atlas TH (RWATH) is an open-source web map tracing where mine-sourced and industry-sourced arsenic and heavy-metal contamination can reach
-people, food and water in Thailand. This project was built under a live streaming <a href="https://www.youtube.com/live/lv6D71MVuUs?si=G8wRyoIwWV8zDozy"> "Hackathon: Building a River Toxicity Map Overnight" </a>
+people, food and water in Thailand. 
 
 <img width="989" height="173" alt="overview-flow" src="https://github.com/user-attachments/assets/e1eb74d3-8151-4415-a2ef-f48ee8920a4c" />
 
@@ -36,3 +36,6 @@ npm run dev
 | [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |
 
 Contributions are welcome, please see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Note 
+This project was built under a live streaming <a href="https://www.youtube.com/live/lv6D71MVuUs?si=G8wRyoIwWV8zDozy"> "Hackathon: Building a River Toxicity Map Overnight" </a>
