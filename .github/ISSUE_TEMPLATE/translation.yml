@@ -1,0 +1,34 @@
+name: แก้ไขคำแปล/ข้อความ (Translation or wording fix)
+description: คำแปลไทย–อังกฤษผิด ตกหล่น หรืออ่านยาก (A Thai or English text is wrong, missing or unclear)
+title: '[Text] '
+labels: ['translation']
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: ภาษา (Language)
+      options:
+        - ไทย (Thai)
+        - อังกฤษ (English)
+        - ทั้งสองภาษา (Both)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: อยู่ตรงไหนของเว็บไซต์ (Where on the site)
+      placeholder: 'เช่น การ์ดชั้นข้อมูล "นาข้าว" ส่วน "อ่านเพิ่มเติม" (e.g. the "Rice fields" card, Read more)
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: ข้อความปัจจุบัน (Current text)
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: ข้อความที่เสนอ (Suggested text)
+    validations:
+      required: true

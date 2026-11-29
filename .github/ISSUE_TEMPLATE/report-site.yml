@@ -1,0 +1,74 @@
+name: แจ้งจุดของเสีย/การปนเปื้อน (Report a waste or contamination site)
+description: แจ้งสถานที่ที่มีรายงานการทิ้งของเสีย การปนเปื้อน หรือโรงงานไม่มีใบอนุญาต (Tell us about a reported waste, dumping or contamination site)
+title: '[Site] '
+labels: ['site report', 'data']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่ช่วยกันสังเกตการณ์นะ! ไม่ต้องเขียนโค้ด กรอกเท่าที่ทราบก็พอ ทีมงานจะตรวจสอบก่อนนำขึ้นแผนที่แน่นอน
+        Thank you for helping watch our rivers! No coding needed. Fill in what you know, and the team checks every report before it goes on the map.
+
+        > **เหตุอันตรายหรือเหตุฉุกเฉิน?** อย่าเข้าใกล้พื้นที่ เหตุฉุกเฉินโทร **191 / 1669** ร้องเรียนมลพิษ: สายด่วนกรมควบคุมมลพิษ **1650** (จ.–ศ. 08.30–18.00 น.) โรงงาน: กรมโรงงานอุตสาหกรรม **1564** ตลอด 24 ชม.: LINE **@Traffyfondue**
+        > **Danger or emergency?** Stay away from the site and call **191 / 1669**. To report pollution, call the Pollution Control Department on **1650** (Mon–Fri 08:30–18:00), or the Department of Industrial Works on **1564** for factories, or use LINE **@Traffyfondue** (24 hours). This form is not monitored around the clock.
+
+        > **🔒 ข้อมูลนี้เป็นสาธารณะ** ทุกคนสามารถเห็นได้ โปรดอย่าใส่ชื่อ เบอร์โทร หรือที่อยู่ของบุคคลทั่วไป (รวมถึงของคุณเอง) ให้เล่าเฉพาะสิ่งที่เห็นหรือที่มีรายงานไว้อย่างมีอ้างอิง โปรดงดเว้นการกล่าวหาอย่างไม่มีหลักฐานหรือที่มาที่ไป
+        > **This issue is public.** Don't include names, phone numbers or home addresses of private people (including yourself), and don't accuse anyone of a crime. Describe only what you saw or what has been reported.
+  - type: input
+    id: place
+    attributes:
+      label: สถานที่ (Place)
+      description: ชื่อสถานที่ ตำบล อำเภอ จังหวัด (Place name, subdistrict, district, province)
+      placeholder: 'เช่น บ้านหนองหอย ต.หัวหว้า อ.ศรีมหาโพธิ จ.ปราจีนบุรี'
+    validations:
+      required: true
+  - type: input
+    id: coords
+    attributes:
+      label: พิกัด หรือลิงก์แผนที่ (Coordinates or map link)
+      description: ละติจูด, ลองจิจูด หรือลิงก์ Google Maps (ถ้ามี) (Latitude, longitude, or a Google Maps link (if you have one))
+      placeholder: '13.9600, 101.4800'
+  - type: dropdown
+    id: kind
+    attributes:
+      label: ประเภท (Type)
+      options:
+        - กองขยะ/ฝังกลบของเสีย (Waste dump or burial)
+        - โรงงานคัดแยก/รีไซเคิล (เช่น ขยะอิเล็กทรอนิกส์) (Sorting or recycling plant (e.g. e-waste))
+        - น้ำเสีย/สีหรือกลิ่นผิดปกติในแหล่งน้ำ (Wastewater, odd colour or smell in water)
+        - ปลาตายหรือสัตว์น้ำผิดปกติ (Dead fish or sick aquatic life)
+        - เหมืองแร่ (Mine)
+        - อื่น ๆ (Other)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: สิ่งที่พบหรือมีรายงาน (What was seen or reported)
+      description: เกิดอะไรขึ้น เมื่อไร (What happened, and when)
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: แหล่งข้อมูลสาธารณะ (Public sources)
+      description: |
+        ลิงก์ข่าว ประกาศหน่วยงานรัฐ หรือรายงานวิจัย (ยิ่งมากยิ่งดี) จุดที่ไม่มีแหล่งข้อมูลสาธารณะจะยังไม่ขึ้นแผนที่
+        News articles, government notices or research reports (more is better). Sites without a public source stay off the map until one is found.
+      placeholder: |
+        - https://...
+        - https://...
+  - type: textarea
+    id: photos
+    attributes:
+      label: รูปภาพ (ถ้ามี) (Photos (optional))
+      description: ลากรูปมาวางได้ ถ่ายจากที่สาธารณะเท่านั้น และระวังไม่ให้เห็นหน้าคนหรือป้ายทะเบียนรถ · Drag images here. Only take photos from public places, and avoid showing faces or licence plates.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: ก่อนส่ง (Before you submit)
+      options:
+        - label: ฉันไม่ได้ใส่ข้อมูลส่วนบุคคลของผู้อื่น (I haven't included anyone's personal information)
+          required: true
+        - label: ฉันเล่าตามที่เห็นหรือตามที่มีรายงาน ไม่ได้กล่าวหาบุคคลหรือบริษัทห้างร้านใด ๆ (I've described what was seen or reported, without accusing any person or company)
+          required: true

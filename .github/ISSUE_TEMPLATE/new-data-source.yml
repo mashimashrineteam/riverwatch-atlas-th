@@ -1,0 +1,57 @@
+name: เสนอชุดข้อมูลใหม่ (Suggest a data source)
+description: เสนอชุดข้อมูลสำหรับเพิ่มเป็นชั้นข้อมูลบนแผนที่ (Suggest a dataset to add as a map layer)
+title: '[Data] '
+labels: ['data source', 'data']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ชั้นข้อมูลควรช่วยติดตามเส้นทางการปนเปื้อนได้ในขั้นใดขั้นหนึ่ง ตั้งแต่ แหล่งกำเนิด → การเคลื่อนที่ → การตรวจวัด → การสัมผัส → ประชาชน
+        A layer should help trace a contamination pathway: sources → transport → monitoring → exposure → population.
+        See [data sources & licenses](https://github.com/mashimashrineteam/riverwatch-atlas-th/blob/main/docs/data-sources.md) for what we already use.
+  - type: input
+    id: name
+    attributes:
+      label: ชื่อชุดข้อมูล (Dataset name)
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: ผู้จัดทำ/หน่วยงาน (Provider)
+      placeholder: 'เช่น กรมควบคุมมลพิษ (e.g. Pollution Control Department)'
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: ลิงก์ดาวน์โหลดหรือหน้าข้อมูล (Download or landing page URL)
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: สัญญาอนุญาต/เงื่อนไขการใช้ (License or terms of use)
+      description: เช่น Open Data Common, CC BY 4.0, ODbL ถ้าไม่ทราบให้เขียนว่า "ไม่ทราบ" (e.g. Open Data Common, CC BY 4.0, ODbL. Write "unknown" if you don't know.)
+    validations:
+      required: true
+  - type: dropdown
+    id: group
+    attributes:
+      label: อยู่ในกลุ่มใด (Which group)
+      options:
+        - แหล่งกำเนิด (Sources (mines, factories, waste))
+        - การเคลื่อนที่ของสาร (Transport (rivers, canals, groundwater))
+        - การตรวจวัด (Monitoring (water quality, sampling))
+        - การสัมผัส (Exposure (raw water, farms, food))
+        - เกี่ยวข้องกับประชากร (Population)
+  - type: textarea
+    id: why
+    attributes:
+      label: ทำไมชุดข้อมูลนี้จึงมีประโยชน์ (Why it helps)
+      description: ช่วยตอบคำถามอะไรบนแผนที่ (What question does it help answer on the map?)
+  - type: textarea
+    id: details
+    attributes:
+      label: รายละเอียดเพิ่มเติม (Details)
+      description: รูปแบบไฟล์ (CSV, SHP, GeoJSON …) ปีข้อมูล ความละเอียด ขนาดไฟล์ ข้อมูลส่วนบุคคลที่ต้องตัดออก (Format, year, resolution, size, any personal data that would need removing)

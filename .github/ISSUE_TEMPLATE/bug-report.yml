@@ -1,0 +1,43 @@
+name: แจ้งปัญหาการใช้งาน, ข้อมูลผิดพลาด หรือแจ้งปัญหาเรื่อง License ของข้อมูล · Report a bug or data error
+description: แผนที่ทำงานผิดปกติ หรือข้อมูลบนแผนที่ไม่ถูกต้อง (Something on the map is broken or a layer shows wrong data)
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: ประเภทปัญหา (Type of problem)
+      options:
+        - แผนที่/หน้าเว็บทำงานผิดปกติ (The map or page isn't working)
+        - ข้อมูลในชั้นข้อมูลผิดหรือไม่อัปเดต (A layer's data is wrong or out of date)
+        - การอ้างอิง/แหล่งที่มาผิด (A citation or source is wrong)
+    validations:
+      required: true
+  - type: input
+    id: layer
+    attributes:
+      label: ชั้นข้อมูล หรือส่วนที่เกี่ยวข้อง (Layer or part of the site)
+      placeholder: 'เช่น สถานีตรวจวัดคุณภาพน้ำ e.g. (Surface water quality)
+  - type: textarea
+    id: what
+    attributes:
+      label: เกิดอะไรขึ้น และสิ่งที่ควรเป็นเป็นอย่างไร (What happened, and what should happen)
+      description: ถ้าเป็นข้อมูลผิด บอกตำแหน่งและแหล่งที่ถูกต้อง (ถ้ามี) (For data errors, give the location and a correct source if you have one)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: คุณเจอปัญหานี้ได้อย่างไร ? (Steps to reproduce)
+      placeholder: |
+        1. เปิดชั้นข้อมูล … (Turn on layer …)
+        2. คลิกที่ … (Click …)
+  - type: input
+    id: device
+    attributes:
+      label: อุปกรณ์และเบราว์เซอร์ (Device and browser)
+      placeholder: 'เช่น iPhone 15, Safari (e.g. Windows 11, Chrome)'
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: ภาพหน้าจอ (ถ้ามี) (Screenshot (optional))
