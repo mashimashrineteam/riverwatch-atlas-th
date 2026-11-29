@@ -14,14 +14,6 @@ export default function LoadingScreen({ ready, done, loaded, total, onChoose }) 
       <p className="font-semibold text-ink">RiverWatch Atlas TH</p>
       {ready ? (
         <div className="animate-fade-in flex flex-col items-center gap-3">
-          <section className="max-w-md border border-line p-3 text-left" aria-labelledby="about-map-title">
-            <h2 id="about-map-title" className="eyebrow mb-1">
-              {t('aboutMapTitle')}
-            </h2>
-            <p className="text-body">{t('aboutMap')}</p>
-            <h2 className="eyebrow mt-3 mb-1">{t('wqiNoteTitle')}</h2>
-            <p className="text-body">{t('wqiNoteLong')}</p>
-          </section>
           <p className="max-w-sm text-center text-body">{t('tourPrompt')}</p>
           <div className="flex flex-wrap justify-center gap-2">
             <button className="btn-primary" onClick={() => onChoose('tour')}>
@@ -55,7 +47,8 @@ export default function LoadingScreen({ ready, done, loaded, total, onChoose }) 
           </p>
         </>
       )}
-      <p className="font-semibold text-ink">{t('desktopHint')}</p>
+      <p className=" text-ink">{t('desktopHint')}</p>
+
     </div>
   )
 }
