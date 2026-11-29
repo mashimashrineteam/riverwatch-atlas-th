@@ -23,6 +23,7 @@
     "data:factories": "node scripts/factories.mjs",
     "check:size": "node scripts/check-size.mjs dist",
     "lint": "eslint .",
+    "test": "node --test \"tests/*.test.js\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "data:news": "node scripts/news.mjs",
