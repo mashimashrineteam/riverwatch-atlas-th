@@ -7,10 +7,10 @@ people, food and water in Thailand. Contributions in Thai or English are welcome
 
 - **Report a problem or a data error** open an issue with the layer, the location, what looks wrong and (optional) how it should be. 
 - **Suggest a dataset** open an issue with its source link and license/terms. A layer should help trace a
-  contamination pathway 
-
-  "source → transport → monitoring → exposure → population" 
-
+  contamination pathway
+  
+  <img width="989" height="173" alt="overview-flow" src="https://github.com/user-attachments/assets/a3a2e17e-623d-4871-bfb2-d330b9b29b10" />
+  
 - **Improve the code or docs** open a pull request.
 
 ## Pull requests
