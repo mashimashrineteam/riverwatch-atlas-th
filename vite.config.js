@@ -24,6 +24,8 @@ const serve = {
   }, // preview already gzips text itself
 }
 
+const SITE_URL = 'https://riverwatchth.org'
+
 const seo = siteUrl => ({
   name: 'seo',
   transformIndexHtml: html =>
@@ -52,6 +54,7 @@ const seo = siteUrl => ({
 })
 
 export default defineConfig(({ mode }) => {
-  const siteUrl = (loadEnv(mode, process.cwd(), 'VITE_').SITE_URL ?? '').replace(/\/+$/, '')
+  // SITE_URL from the environment or .env overrides the production address (prefix '' so the plain name is read).
+  const siteUrl = (loadEnv(mode, process.cwd(), '').SITE_URL || SITE_URL).replace(/\/+$/, '')
   return { plugins: [react(), tailwindcss(), serve, seo(siteUrl)] }
 })
