@@ -12,6 +12,8 @@ people, food and water in Thailand.
 Built with Vite, React, Tailwind CSS, MapLibre GL and PMTiles. Everything is served as static files with no Backends.
 Thai first, with an English switch.
 
+**[riverwatchth.org](https://riverwatchth.org/)**
+
 - **Guided tour** of the crisis (5 scenes) or free exploration, chosen after the map has loaded
 - **Layer cards** with subcategories and sublayers, color keys and map icons, and a "Read more" card with an APA 7
   citation and methodology for every layer
