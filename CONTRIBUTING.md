@@ -1,12 +1,16 @@
 # Contributing to RiverWatch Atlas TH
 
 Thank you for helping! RiverWatch Atlas TH maps where mine and industry-sourced arsenic and heavy-metal contamination can reach
-people, food and water in Thailand. Contributions in Thai or English are welcome.
+people, food and water in Thailand. Contributions in Thai or English are welcome, and no coding is needed to report a
+site or a data error. By taking part you agree to our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Many Ways to help us !
 
-- **Report a problem or a data error** open an issue with the layer, the location, what looks wrong and (optional) how it should be. 
-- **Suggest a dataset** open an issue with its source link and license/terms. A layer should help trace a
+- **Report a waste or contamination site**: use the [site report form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=report-site.yml).
+  Public sources only, and no personal data.
+- **Report a problem or a data error**: use the [bug report form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=bug-report.yml).
+- **Fix a translation**: use the [translation form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=translation.yml).
+- **Suggest a dataset**: use the [data source form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=new-data-source.yml), with its source link and license or terms. A layer should help trace a
   contamination pathway
   
   <img width="989" height="173" alt="overview-flow" src="https://github.com/user-attachments/assets/a3a2e17e-623d-4871-bfb2-d330b9b29b10" />
@@ -26,6 +30,8 @@ people, food and water in Thailand. Contributions in Thai or English are welcome
 
 1. Every dataset "needs" a source and known terms, cited in APA 7, see [docs/data-sources.md](docs/data-sources.md).
    Don't guess publication years, titles or licenses: leave them empty until confirmed.
-2. **No personal data in `public/`** drop names of private individuals, company (if not widely confirm yet) and exact home addresses before publishing! 
-3. Each deployed file must stay under 25 MiB. Large layers become PMTiles, see [docs/data-pipeline.md](docs/data-pipeline.md).
-4. Raw downloads stay in `data/` (git-ignored); commit only what the map serves.
+2. **No personal data in `public/`**: drop names of private individuals and exact home addresses before publishing.
+3. **Attribute, don't accuse.** Name a company only when a public source reports an official action against it, and
+   word it as reported ("officials shut…", "police alleged…"). Cases under investigation are not convictions.
+4. Each deployed file must stay under 25 MiB. Large layers become PMTiles, see [docs/data-pipeline.md](docs/data-pipeline.md).
+5. Raw downloads stay in `data/` (git-ignored); commit only what the map serves.
