@@ -17,5 +17,5 @@ export default {
     },
   ],
   contact: 'mashima573@gmail.com',
-  repo: 'https://github.com/',
+  repo: 'https://github.com/mashimashrineteam/riverwatch-atlas-th',
 }
