@@ -48,7 +48,7 @@ src/
     story.config.js     the guided tour: scene text, camera, which layers each scene shows
     team.config.js      team card content
   i18n.jsx              interface text in Thai and English
-  App.jsx               loading, sidebar, layer state, tour controller
+  App.jsx               loading, sidebar (drawer on mobile), layer state, tour controller
   components/
     MapView.jsx         MapLibre map, basemaps, popups, news button, layer sync
     LayerRow.jsx        sidebar cards (LayerRow) and cards with sublayers (FamilyRow), subcategory lists
@@ -72,6 +72,7 @@ src/
     categories.js       subcategory lists and counts
     wqi.js              WQI classes, colors and default round
     icons.js            turns lucide icons into map images
+    media.js            useIsMobile hook: below the md breakpoint (768px) the sidebar becomes a drawer opened from a top bar
   index.css             palette + shared Tailwind utilities (card, floating, field, btn-primary, …)
 scripts/                data build scripts (Node). see data-pipeline.md for more information
 public/data/            built map data (deployed)

@@ -38,7 +38,7 @@ export default function Timeline({ layer, onRound, onClose }) {
 
   return (
     <section className="floating pointer-events-auto w-full max-w-3xl space-y-2 p-3 text-xs" aria-label={t('wqiTitle')}>
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2 md:flex-nowrap">
         <button
           className="btn-secondary px-2"
           title={t(playing ? 'pause' : 'play')}
@@ -47,14 +47,14 @@ export default function Timeline({ layer, onRound, onClose }) {
         >
           {playing ? <Pause className="size-4" aria-hidden="true" /> : <Play className="size-4" aria-hidden="true" />}
         </button>
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <p className="eyebrow">{t('wqiTitle')}</p>
           <p className="whitespace-nowrap text-sm font-semibold">
             {label(rounds[index])} · {t('round')} {rounds[index].round}/{rounds[index].year}
           </p>
           <p className="text-faint">{t('wqiNote')}</p>
         </div>
-        <ul className="flex flex-wrap justify-end gap-x-3 gap-y-1">
+        <ul className="order-last flex w-full flex-wrap gap-x-3 gap-y-1 md:order-none md:w-auto md:justify-end">
           {[...counts].map(([c, n]) => (
             <li key={c.color} className="flex items-center gap-1">
               <span className="size-2.5 rounded-full" style={{ background: c.color }} aria-hidden="true" />
@@ -81,7 +81,7 @@ export default function Timeline({ layer, onRound, onClose }) {
           onRound(Number(e.target.value))
         }}
       />
-      <div className="flex justify-between text-faint">
+      <div className="hidden justify-between text-faint md:flex">
         {rounds.map((r, i) => (
           <button
             key={r.key}

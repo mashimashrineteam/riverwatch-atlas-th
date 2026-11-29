@@ -162,7 +162,7 @@ export default function MapView({ layers, onReady, onChange, onSettled, onNews, 
   return (
     <div className="relative h-full w-full">
       <div ref={box} className="h-full w-full" />
-      <div className="absolute right-2 top-2 z-10 flex w-56 flex-col gap-2">
+      <div className="absolute right-2 top-2 z-10 flex w-44 flex-col gap-2 md:w-56">
         <div className="floating space-y-1 p-2 text-xs">
           <p className="eyebrow">{t('basemap')}</p>
           {BASEMAPS.map(b => (

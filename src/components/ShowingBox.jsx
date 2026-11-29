@@ -2,11 +2,11 @@ import { ChevronDown, Eye } from 'lucide-react'
 import { useI18n } from '../i18n'
 import LayerKey from './LayerKey'
 
-export default function ShowingBox({ layers }) {
+export default function ShowingBox({ layers, defaultOpen = true }) {
   const { t, tr, num } = useI18n()
   const shown = layers.filter(l => l.visible)
   return (
-    <details open className="floating group/showing pointer-events-auto w-56 shrink-0 text-xs">
+    <details open={defaultOpen} className="floating group/showing pointer-events-auto w-56 max-w-full shrink-0 text-xs">
       <summary className="disclosure p-2">
         <Eye className="size-3.5" aria-hidden="true" />
         <span className="eyebrow flex-1">{t('showing')}</span>
@@ -16,7 +16,7 @@ export default function ShowingBox({ layers }) {
           aria-hidden="true"
         />
       </summary>
-      <ul className="divider max-h-48 space-y-1 overflow-y-auto p-2">
+      <ul className="divider max-h-32 space-y-1 md:max-h-48 overflow-y-auto p-2">
         {shown.length ? (
           shown.map(l => (
             <li key={l.id} className="flex items-center gap-1.5">

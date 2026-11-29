@@ -23,7 +23,7 @@ export default function SlidePanel({ open, onClose, title, children }) {
     <aside
       inert={!open}
       aria-labelledby={titleId}
-      className={`sidebar absolute inset-y-0 left-0 z-panel w-80 space-y-4 text-sm
+      className={`sidebar absolute inset-y-0 left-0 z-panel w-full max-w-80 space-y-4 text-sm
       transition-transform duration-300 ${open ? 'translate-x-0 shadow-lg' : '-translate-x-full'}`}
     >
       <div className="flex items-start gap-2">

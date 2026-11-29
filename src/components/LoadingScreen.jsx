@@ -47,7 +47,7 @@ export default function LoadingScreen({ ready, done, loaded, total, onChoose }) 
           </p>
         </>
       )}
-      <p className=" text-ink">{t('desktopHint')}</p>
+      <p className="text-ink md:hidden">{t('desktopHint')}</p>
     </div>
   )
 }

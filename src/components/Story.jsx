@@ -21,8 +21,11 @@ export default function Story({ step, layers, onStep, onEnd }) {
   }, [step, last, onStep, onEnd])
 
   return (
-    <div className="pointer-events-none absolute inset-x-0 bottom-6 z-story flex justify-center px-4">
-      <section className="floating pointer-events-auto w-full max-w-xl space-y-3 p-4 text-sm" aria-live="polite">
+    <div className="pointer-events-none absolute inset-x-0 bottom-2 z-story flex justify-center px-2 md:bottom-6 md:px-4">
+      <section
+        className="floating pointer-events-auto max-h-[55dvh] w-full max-w-xl space-y-3 overflow-y-auto p-3 text-sm md:max-h-none md:p-4"
+        aria-live="polite"
+      >
         <div className="flex items-center gap-2">
           <p className="eyebrow flex-1 tabular-nums">
             {t('scene')} {step + 1} / {SCENES.length}
@@ -58,11 +61,11 @@ export default function Story({ step, layers, onStep, onEnd }) {
           </ul>
         )}
         <div className="flex items-center gap-2">
-          <div className="flex flex-1 gap-1">
+          <div className="flex min-w-0 flex-1 flex-wrap gap-1">
             {SCENES.map((s, i) => (
               <button
                 key={i}
-                className={`h-1.5 w-6 ${i === step ? 'bg-ink' : 'bg-line hover:bg-faint'}`}
+                className={`h-1.5 w-4 md:w-6 ${i === step ? 'bg-ink' : 'bg-line hover:bg-faint'}`}
                 title={tr(s.title)}
                 aria-label={tr(s.title)}
                 aria-current={i === step}
