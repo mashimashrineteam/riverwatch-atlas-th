@@ -12,7 +12,7 @@ economic status, religion, or political view.
 เราให้คำมั่นว่าทุกคนสามารถมีส่วนร่วมกับโปรเจ็กได้โดยไม่ถูกคุกคาม ไม่ว่าจะมีอายุ รูปร่าง ความพิการ เชื้อชาติ สัญชาติ เพศสภาพ
 รสนิยมทางเพศ ประสบการณ์ การศึกษา สถานะทางสังคมหรือเศรษฐกิจ ศาสนา หรือความเห็นทางการเมืองแบบใด
 
-## Expected behaviour (การปฏิบัติตัวที่ควรกระทำ)
+## Expected behaviour (การปฏิบัติที่พึงประสงค์)
 
 - Be kind and patient, especially with people new to GitHub, code or maps.
 - Respect people affected by pollution: their health, livelihoods and safety come before winning an argument.
@@ -26,7 +26,7 @@ economic status, religion, or political view.
 - โต้แย้งที่ความคิดและข้อมูล ไม่ใช่ที่ตัวบุคคล
 - ยอมรับเมื่อถูกทักท้วง และแก้ไขเมื่อพบข้อผิดพลาด
 
-## Not acceptable (สิ่งที่ไม่สามารถยอมรับได้)
+## Not acceptable (การปฏิบัติที่ไม่พึงประสงค์)
 
 - Harassment, insults, threats, or sexual language or imagery.
 - Hate or stereotyping based on nationality or ethnicity, including blaming a whole group for a company's actions.
@@ -50,7 +50,7 @@ project, such as live streams and social media.
 
 ใช้กับทุกพื้นที่ใน reposiry นี้ (Issue, Pull request, discussions, reviews) และทุกที่ที่เกี่ยวข้องกับโปรเจกต์ เช่น ไลฟ์สตรีมและโซเชียลมีเดีย
 
-## Reporting (การแจ้งเรื่อง)
+## Reporting (การแจ้งเรื่องเหตุหากพบการปฏิบัติที่ไม่พึงประสงค์)
 
 Report a problem privately to the maintainers at **CONTACT_EMAIL**. You can also use GitHub's _Report content_ button on
 any comment. Reports are kept confidential. If a public issue contains personal data, we hide or edit it first and ask
