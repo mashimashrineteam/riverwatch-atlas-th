@@ -24,6 +24,8 @@ jobs:
         run: npm run format:check
       - name: Bugs and React rules (ESLint, src/)
         run: npm run lint
+      - name: Tests (citations, parsers, data and config checks)
+        run: npm test
       - name: Syntax-check build scripts
         run: for f in scripts/*.mjs scripts/lib/*.js; do node --check "$f"; done
       - run: npm run build
