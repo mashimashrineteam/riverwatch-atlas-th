@@ -219,6 +219,7 @@ export default [
       doi: '10.1038/ncomms13603',
       attribution: 'HydroLAKES v1.0 (Messager et al., 2016)',
       source_url: 'https://www.hydrosheds.org/products/hydrolakes',
+      license: 'CC BY 4.0',
       retrieved_at: '2026-11-26',
     },
     methodology: {
@@ -271,6 +272,7 @@ export default [
       doi: '10.1002/hyp.9740',
       attribution: 'HydroRIVERS v1.0 (Lehner & Grill, 2013)',
       source_url: 'https://www.hydrosheds.org/products/hydrorivers',
+      license: 'HydroSHEDS v1 License (© WWF)',
       retrieved_at: '2026-11-26',
     },
     methodology: {
@@ -368,6 +370,7 @@ export default [
       },
       described: true,
       source_url: 'https://opendata.pwa.co.th/sq/dataset/d_c02_004/resource/682a218b-07ff-45ea-bad2-25893c4e91ce',
+      license: 'Open Data Common',
       retrieved_at: '2026-11-27',
     },
     methodology: {
@@ -484,12 +487,185 @@ export default [
     visible: false,
     color: '#171717',
     note: '',
-    cite: {
-      retrieved_at: '2026-11-27',
-    },
+    cite: [
+      // sites 1
+      {
+        type: 'news',
+        title: 'DSI to probe Chinese firm in Prachin Buri for possessing 8,000 tonnes of electronic waste',
+        publisher: 'Nation Thailand',
+        published: '2025-06',
+        source_url: 'https://www.nationthailand.com/news/general/40051412',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 1, 16
+      {
+        type: 'news',
+        title: 'Three arrested for allegedly smuggling e-waste from closed Chinese factory',
+        publisher: 'Nation Thailand',
+        published: '2025-08-14',
+        source_url: 'https://www.nationthailand.com/news/general/40054026',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 16
+      {
+        type: 'news',
+        title: 'Police halt illegal electronic waste transport in Prachin Buri',
+        publisher: 'The Thaiger',
+        source_url:
+          'https://thethaiger.com/hot-news/crime/police-halt-illegal-electronic-waste-transport-in-prachin-buri',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 2
+      {
+        type: 'news',
+        title: 'Prachinburi governor shuts illegal e-waste plant in forest reserve',
+        publisher: 'Khaosod English',
+        published: '2026-08-08',
+        source_url:
+          'https://www.khaosodenglish.com/tech/2026/08/08/prachinburi-governor-shuts-illegal-e-waste-plant-in-forest-reserve/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 3
+      {
+        type: 'news',
+        title: 'Thailand monitors Prachin Buri floodwater for toxic contamination',
+        publisher: 'Nation Thailand',
+        published: '2026-10',
+        source_url: 'https://www.nationthailand.com/news/general/40071879',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 3
+      {
+        type: 'news',
+        title: "Thai floods expose waste pollution in 'garbage dump' region",
+        publisher: 'The Star (AFP)',
+        published: '2026-11-19',
+        source_url:
+          'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/19/thai-floods-expose-waste-pollution-in-039garbage-dump039-region',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 4, 17
+      {
+        type: 'news',
+        title: 'Chachoengsao raid uncovers over 6,000 tonnes of industrial waste',
+        publisher: 'Nation Thailand',
+        published: '2026-11',
+        source_url: 'https://www.nationthailand.com/news/general/40073679',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 5
+      {
+        type: 'news',
+        title: 'Cops raid shady electronic waste plant',
+        publisher: 'Bangkok Post',
+        published: '2018-05',
+        source_url: 'https://bangkokpost.com/news/environment/1472601/cops-raid-shady-electronic-waste-plant',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 6
+      {
+        type: 'news',
+        title: 'Thai officials raid illegal e-waste facility, arrest two Chinese nationals',
+        publisher: 'Khaosod English',
+        published: '2025-01-26',
+        source_url:
+          'https://www.khaosodenglish.com/news/2025/01/26/thai-officials-raid-illegal-e-waste-facility-arrest-two-chinese-nationals/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 7
+      {
+        type: 'news',
+        title: 'Trail of debris leads to 1,200-ton e-waste seizure at Chinese factory',
+        publisher: 'Khaosod English',
+        published: '2025-01-06',
+        source_url:
+          'https://www.khaosodenglish.com/featured/2025/01/06/trail-of-debris-leads-to-1200-ton-e-waste-seizure-at-chinese-factory/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 8
+      {
+        type: 'news',
+        title: 'Thailand raids illegal e-waste plant run by Chinese operators',
+        publisher: 'Chiang Rai Times',
+        source_url:
+          'https://www.chiangraitimes.com/thailand-news/thailand-raids-illegal-e-waste-plant-run-by-chinese-operators/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 9
+      {
+        type: 'news',
+        title: 'Two Chinese-owned factories in Samut Sakhon raided',
+        publisher: 'Nation Thailand',
+        published: '2025-02',
+        source_url: 'https://www.nationthailand.com/news/general/40046155',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 11
+      {
+        type: 'news',
+        title: 'Rayong raid finds at least 2,500 tonnes of e-waste and scrap',
+        publisher: 'Nation Thailand',
+        published: '2026-10',
+        source_url: 'https://www.nationthailand.com/news/general/40072391',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 12
+      {
+        type: 'news',
+        title: 'Rayong factory told to pay 1.3bn baht compensation for poisoning farmland',
+        publisher: 'Nation Thailand',
+        source_url: 'https://nationthailand.com/in-focus/40002109',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 12
+      {
+        type: 'news',
+        title: 'Chemical fires still burning at deserted Rayong plant as 67 locals treated',
+        publisher: 'Nation Thailand',
+        published: '2024',
+        source_url: 'https://www.nationthailand.com/news/general/40037460',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 13
+      {
+        type: 'news',
+        title: 'Illegal waste found in Rayong factories, two sites shut down',
+        publisher: 'ASEAN Now',
+        source_url: 'https://aseannow.com/topic/1377701-illegal-waste-found-in-rayong-factories-two-sites-shut-down/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 14
+      {
+        type: 'news',
+        title: 'Thai customs reports 9,670 tonnes of imported waste seized in 11 months',
+        publisher: 'Nation Thailand',
+        source_url: 'https://www.nationthailand.com/news/general/40072784',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 15
+      {
+        type: 'news',
+        title: 'Illegal e-scrap imports blocked in Malaysia, Thailand',
+        publisher: 'Resource Recycling',
+        published: '2025-05-29',
+        source_url:
+          'https://resource-recycling.com/e-scrap/2025/05/29/illegal-e-scrap-imports-blocked-in-malaysia-thailand/',
+        retrieved_at: '2026-11-29',
+      },
+      // sites 18
+      {
+        type: 'news',
+        title: 'Rare earth rush in Myanmar blamed for toxic river spillover into Thailand',
+        publisher: 'Mongabay',
+        published: '2025-06',
+        source_url:
+          'https://news.mongabay.com/2025/06/rare-earth-rush-in-myanmar-blamed-for-toxic-river-spillover-into-thailand/',
+        retrieved_at: '2026-11-29',
+      },
+    ],
     methodology: {
-      th: 'อ่านพิกัดละติจูด/ลองจิจูด (WGS 84) จากแหล่งข้อมูล แล้วแสดงผลเป็นจุดโดยไม่ได้แปลงข้อมูลเพิ่มเติม',
-      en: 'Latitude/longitude (WGS 84) read from the source and shown as points without further processing.',
+      th: 'ทีมงานรวบรวมรายชื่อสถานที่จากรายงานข่าว (ดูรายการอ้างอิง) อ่านพิกัดละติจูด/ลองจิจูด (WGS 84) แล้วแสดงผลเป็นจุดโดยไม่ได้แปลงข้อมูลเพิ่มเติม ตำแหน่งเป็นค่า "โดยประมาณ" ตามรายงานข่าว',
+      en: 'Sites compiled by the team from news reports (see references). Latitude/longitude (WGS 84) shown as points without further processing; locations are approximate, as reported in the news.',
     },
   },
 
