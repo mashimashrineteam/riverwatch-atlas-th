@@ -1,7 +1,11 @@
-# RiverWatch Atlas TH
+<img width="1280" height="320" alt="static-baner" src="https://github.com/user-attachments/assets/7f4f4f9e-5b23-456e-a642-10f2ee113096" />
 
-An open-source web map tracing where mine- and industry-sourced arsenic and heavy-metal contamination can reach
-people, food and water in Thailand 
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+# RiverWatch Atlas TH (RWATH)
+
+RWATH is an open-source web map tracing where mine-sourced and industry-sourced arsenic and heavy-metal contamination can reach
+people, food and water in Thailand. This project was built under a live streaming <a href="https://www.youtube.com/live/lv6D71MVuUs?si=G8wRyoIwWV8zDozy"> "Hackathon: Building a River Toxicity Map Overnight" </a>
 
 <img width="989" height="173" alt="overview-flow" src="https://github.com/user-attachments/assets/e1eb74d3-8151-4415-a2ef-f48ee8920a4c" />
 
@@ -32,7 +36,3 @@ npm run dev
 | [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |
 
 Contributions are welcome, please see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-Code: [MIT](LICENSE). The datasets keep their own licenses; see [data sources](docs/data-sources.md).
