@@ -1,9 +1,11 @@
 # RiverWatch Atlas TH
 
 An open-source web map tracing where mine- and industry-sourced arsenic and heavy-metal contamination can reach
-people, food and water in Thailand: **sources → transport pathways → monitoring → exposure → population**.
+people, food and water in Thailand 
 
-Built with Vite, React, Tailwind CSS, MapLibre GL and PMTiles. No backend: everything is served as static files.
+<img width="989" height="173" alt="overview-flow" src="https://github.com/user-attachments/assets/e1eb74d3-8151-4415-a2ef-f48ee8920a4c" />
+
+Built with Vite, React, Tailwind CSS, MapLibre GL and PMTiles. Everything is served as static files with no Backends.
 Thai first, with an English switch.
 
 - **Guided tour** of the crisis (5 scenes) or free exploration, chosen after the map has loaded
@@ -15,7 +17,7 @@ Thai first, with an English switch.
 
 ```sh
 npm install
-npm run dev        # http://localhost:5173
+npm run dev       
 ```
 
 ## Documentation
@@ -29,7 +31,7 @@ npm run dev        # http://localhost:5173
 | [Data sources & licenses](docs/data-sources.md) | Where every dataset comes from, under which terms, and how we cite it |
 | [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |
 
-Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome, please see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
