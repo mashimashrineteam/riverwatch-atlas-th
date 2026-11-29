@@ -1,6 +1,8 @@
 # Adding or editing a layer
 
-Every layer is one entry in [`src/layers.config.js`](../src/layers.config.js). Layers are drawn bottom to the top in the
+**English** · [ภาษาไทย](adding-a-layer.th.md)
+
+Every layer is one entry in [`src/config/layers.config.js`](../src/config/layers.config.js). Layers are drawn bottom to the top in the
 order they appear. the sidebar groups them by `group`.
 
 ```js

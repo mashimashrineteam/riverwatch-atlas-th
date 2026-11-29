@@ -17,7 +17,7 @@ body:
     id: layer
     attributes:
       label: ชั้นข้อมูล หรือส่วนที่เกี่ยวข้อง (Layer or part of the site)
-      placeholder: 'เช่น สถานีตรวจวัดคุณภาพน้ำ e.g. (Surface water quality)
+      placeholder: 'เช่น สถานีตรวจวัดคุณภาพน้ำ e.g. (Surface water quality)'
   - type: textarea
     id: what
     attributes:

@@ -1,5 +1,7 @@
 # Data pipeline
 
+**English** · [ภาษาไทย](data-pipeline.th.md)
+
 Map data is built **once, on a developer's machine**, and the results in `public/data/` are committed. Visitors
 and CI never run these steps (the daily news job is the one exception, see [deployment](deployment.md)).
 
@@ -37,7 +39,7 @@ factory owner names). They are not part of the repository, only get them from th
 1. Put new raw files in `data/…`.
 2. Run the matching `npm run data:...` script (start Docker for anything that makes PMTiles).
 3. Update `cite.retrieved_at` (and the other `cite` fields, `methodology` and `note` if needed) in
-   `src/layers.config.js`.
+   `src/config/layers.config.js`.
 4. Commit `public/data/` changes **in their own commit** (e.g. `data: update rice fields 2027`) — binary files grow
    the repository with every change, so update them only when the data really changed.
 

@@ -1,5 +1,7 @@
 # Deployment & CI
 
+**English** · [ภาษาไทย](deployment.th.md)
+
 ```
 feature branch ──pull request──▶ GitHub Actions (CI): format, lint, build, 25 MiB check
                                   Cloudflare Pages: preview deployment of the PR
@@ -17,7 +19,7 @@ Cloudflare Pages limits each file to **25 MiB**. The largest file today is `tile
 
 - Build command `npm run build`, output directory `dist`.
 - The site lives at **https://riverwatchth.org/**. That address is the default `SITE_URL` in `vite.config.js`; set the
-  environment variable `SITE_URL` only to override it. It drives the canonical link, link previews and `sitemap.xml` (see [getting started](getting-started.md#site-address-optional)).
+  environment variable `SITE_URL` only to override it. It drives the canonical link, link previews and `sitemap.xml`.
 - [`public/_headers`](../public/_headers) sets caching and security headers:
   - `/assets/*` and `/fonts/*`: cached for a year (file names change when the content changes)
   - `/data/*`: cached for an hour, then refreshed in the background, so data updates appear within about an hour

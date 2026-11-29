@@ -17,7 +17,7 @@ body:
     id: where
     attributes:
       label: อยู่ตรงไหนของเว็บไซต์ (Where on the site)
-      placeholder: 'เช่น การ์ดชั้นข้อมูล "นาข้าว" ส่วน "อ่านเพิ่มเติม" (e.g. the "Rice fields" card, Read more)
+      placeholder: 'เช่น การ์ดชั้นข้อมูล "นาข้าว" ส่วน "อ่านเพิ่มเติม" (e.g. the "Rice fields" card, Read more)'
     validations:
       required: true
   - type: textarea

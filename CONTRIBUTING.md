@@ -1,5 +1,7 @@
 # Contributing to RiverWatch Atlas TH
 
+**English** · [ภาษาไทย](CONTRIBUTING.th.md)
+
 Thank you for helping! RiverWatch Atlas TH maps where mine and industry-sourced arsenic and heavy-metal contamination can reach
 people, food and water in Thailand. Contributions in Thai or English are welcome, and no coding is needed to report a
 site or a data error. By taking part you agree to our [Code of Conduct](CODE_OF_CONDUCT.md).

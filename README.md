@@ -1,5 +1,7 @@
 <img width="1280" height="320" alt="static-baner" src="https://github.com/user-attachments/assets/7f4f4f9e-5b23-456e-a642-10f2ee113096" />
 
+**English** · [ภาษาไทย](README.th.md)
+
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 # RiverWatch Atlas TH
@@ -32,7 +34,7 @@ npm run dev
 |---|---|
 | [Getting started](docs/getting-started.md) | Run the map locally, project layout |
 | [Features](docs/features.md) | Tour, water quality timeline, news, references: how they work and how to edit them |
-| [Adding or editing a layer](docs/adding-a-layer.md) | `src/layers.config.js`: cards, sublayers, subcategories, icons, citations |
+| [Adding or editing a layer](docs/adding-a-layer.md) | `src/config/layers.config.js`: cards, sublayers, subcategories, icons, citations |
 | [Data pipeline](docs/data-pipeline.md) | Rebuilding map data from raw sources (Node scripts + tippecanoe in Docker) |
 | [Data sources & licenses](docs/data-sources.md) | Where every dataset comes from, under which terms, and how we cite it |
 | [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |

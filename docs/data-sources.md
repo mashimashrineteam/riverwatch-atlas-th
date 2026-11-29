@@ -1,5 +1,7 @@
 # Data sources & licenses
 
+**English** · [ภาษาไทย](data-sources.th.md)
+
 The **code** is MIT-licensed. The **data** in `public/data/` comes from the organizations below and stays under
 their terms. Credit each source when you reuse its data.
 
@@ -8,7 +10,7 @@ their terms. Credit each source when you reuse its data.
 RiverWatch Atlas TH is both a data visualization and a geospatial data integration, so it keeps three things:
 
 - **References** — APA 7 citations of the datasets, reports and original research articles. They are generated from
-  each layer's `cite` in `src/layers.config.js` and shown in the "Read more" card and in the 📖 Data sources &
+  each layer's `cite` in `src/config/layers.config.js` and shown in the "Read more" card and in the 📖 Data sources &
   references panel. See [adding a layer](adding-a-layer.md#citations) for the fields.
 - **Data attribution** — a short credit per layer (creator · license, linked) in the map's ⓘ button.
 - **Methodology** — what we did to each dataset (clip, filter, simplify, join, aggregate), in each layer's
@@ -19,7 +21,7 @@ When the publication year is unknown the citation uses `(n.d.)` with the retriev
 
 > Thai government terms were checked by the team (2026-11-29). Cells marked **–** have no verified source link,
 > provider or terms yet. Please
-> fill them in (in this file and in `cite` in `src/layers.config.js`) before relying on them.
+> fill them in (in this file and in `cite` in `src/config/layers.config.js`) before relying on them.
 
 ## Layers
 

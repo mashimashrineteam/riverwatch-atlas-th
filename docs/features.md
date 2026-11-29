@@ -1,4 +1,6 @@
 # Features
+
+**English** · [ภาษาไทย](features.th.md)
 This Website contains 5 features as below
 
 ## Loading screen and guided tour
@@ -6,7 +8,7 @@ This Website contains 5 features as below
 Every layer downloads behind the loading screen (about 70 MB on the first visit). When loading finishes, the screen
 asks visitors if they want to **take the tour** or **explore on their own**. The "moive slate" button in the sidebar header replays the tour.
 
-The tour is defined in [`src/story.config.js`](../src/story.config.js). Each scene is...
+The tour is defined in [`src/config/story.config.js`](../src/config/story.config.js). Each scene is...
 
 ```js
 {
@@ -83,5 +85,5 @@ button at the bottom right of the map. See [adding a layer](adding-a-layer.md#ci
 
 ## Team card
 
-- The collapsible card under the basemap box reads [`src/team.config.js`](../src/team.config.js): `about`, `members`
+- The collapsible card under the basemap box reads [`src/config/team.config.js`](../src/config/team.config.js): `about`, `members`
 (name, role, affiliation, link), `contact` and `repo`.

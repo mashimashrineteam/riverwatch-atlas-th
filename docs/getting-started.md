@@ -1,5 +1,7 @@
 # Getting started
 
+**English** · [ภาษาไทย](getting-started.th.md)
+
 ## Requirements
 
 - **Node.js 20 or newer**
@@ -41,9 +43,10 @@ server's file watcher occasionally misses a change.
 
 ```
 src/
-  layers.config.js      every map layer goes here: name, group, file, color, icon, citation, methodology (most edits happen here)
-  story.config.js       the guided tour: scene text, camera, which layers each scene shows
-  team.config.js        team card content
+  config/
+    layers.config.js    every map layer goes here: name, group, file, color, icon, citation, methodology (most edits happen here)
+    story.config.js     the guided tour: scene text, camera, which layers each scene shows
+    team.config.js      team card content
   i18n.jsx              interface text in Thai and English
   App.jsx               loading, sidebar, layer state, tour controller
   components/
