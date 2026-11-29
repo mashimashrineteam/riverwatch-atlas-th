@@ -1,4 +1,4 @@
-name: แจ้งปัญหาการใช้งาน, ข้อมูลผิดพลาด หรือแจ้งปัญหาเรื่อง License ของข้อมูล · Report a bug or data error
+name: แจ้งปัญหาการใช้งาน, ข้อมูลผิดพลาด หรือแจ้งปัญหาเรื่อง License ของข้อมูล (Report a bug or data error)
 description: แผนที่ทำงานผิดปกติ หรือข้อมูลบนแผนที่ไม่ถูกต้อง (Something on the map is broken or a layer shows wrong data)
 title: '[Bug] '
 labels: ['bug']
