@@ -8,6 +8,7 @@ site or a data error. By taking part you agree to our [Code of Conduct](CODE_OF_
 
 ## Many Ways to help us !
 
+- **Not comfortable with GitHub?** Report a waste site, contamination or a data error through the [Google Form](https://forms.gle/8GfMscYmRyZTPmxZ8). No GitHub account needed.
 - **Report a waste or contamination site**: use the [site report form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=report-site.yml).
   Public sources only, and no personal data.
 - **Report a problem or a data error**: use the [bug report form](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=bug-report.yml).

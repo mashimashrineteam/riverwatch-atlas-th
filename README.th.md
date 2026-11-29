@@ -39,7 +39,7 @@ npm run dev
 | [แหล่งข้อมูลและสัญญาอนุญาต](docs/data-sources.th.md) | ที่มาของทุกชุดข้อมูล เงื่อนไขการใช้ และวิธีอ้างอิง |
 | [การเผยแพร่และ CI](docs/deployment.th.md) | Cloudflare Pages, การตรวจสอบด้วย GitHub Actions, งานอัปเดตข่าวรายวัน, branch และ release |
 
-ยินดีต้อนรับทุกการมีส่วนร่วม โปรดอ่าน [CONTRIBUTING.th.md](CONTRIBUTING.th.md)
+ยินดีต้อนรับทุกการมีส่วนร่วม โปรดอ่าน [CONTRIBUTING.th.md](CONTRIBUTING.th.md) ไม่ถนัดเขียนโค้ดหรือไม่มีบัญชี GitHub? แจ้งจุดของเสียหรือข้อมูลผิดพลาดผ่าน [Google Form](https://forms.gle/8GfMscYmRyZTPmxZ8) ได้เลย
 
 ## หมายเหตุ
 

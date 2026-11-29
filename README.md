@@ -39,7 +39,7 @@ npm run dev
 | [Data sources & licenses](docs/data-sources.md) | Where every dataset comes from, under which terms, and how we cite it |
 | [Deployment & CI](docs/deployment.md) | Cloudflare Pages, GitHub Actions checks, the daily news job, branches and releases |
 
-Contributions are welcome, please see [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome, please see [CONTRIBUTING.md](CONTRIBUTING.md). No coding or GitHub account? Report a site or a data error through the [Google Form](https://forms.gle/8GfMscYmRyZTPmxZ8).
 
 ## Note 
 This project was built under a live streaming <a href="https://www.youtube.com/live/lv6D71MVuUs?si=G8wRyoIwWV8zDozy"> "Hackathon: Building a River Toxicity Map Overnight" </a>

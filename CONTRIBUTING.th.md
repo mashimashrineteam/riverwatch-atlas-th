@@ -10,6 +10,7 @@ RiverWatch Atlas TH คือแผนที่ที่ติดตามว่
 
 ## คุณสามารถมีส่วนกับโปรเจกต์ได้หลายทาง
 
+- **ไม่ถนัดใช้ GitHub?** แจ้งจุดของเสีย การปนเปื้อน หรือข้อมูลผิดพลาดผ่าน [Google Form](https://forms.gle/8GfMscYmRyZTPmxZ8) ได้เลย ไม่ต้องมีบัญชี GitHub
 - **แจ้งจุดของเสียหรือการปนเปื้อน**: ใช้[แบบฟอร์มแจ้งจุด](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=report-site.yml)
   ใช้เฉพาะแหล่งข้อมูลสาธารณะ และห้ามใส่ข้อมูลส่วนบุคคล
 - **แจ้งปัญหาหรือข้อมูลผิดพลาด**: ใช้[แบบฟอร์มแจ้งปัญหา](https://github.com/mashimashrineteam/riverwatch-atlas-th/issues/new?template=bug-report.yml)

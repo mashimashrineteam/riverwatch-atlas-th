@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: แจ้งข้อมูลผ่าน Google Form ไม่ต้องมีบัญชี GitHub (Report via Google Form, no GitHub account needed)
+    url: https://forms.gle/8GfMscYmRyZTPmxZ8
+    about: สำหรับผู้ที่ไม่ถนัดใช้ GitHub แจ้งจุดของเสีย การปนเปื้อน หรือข้อมูลผิดพลาดได้ที่นี่ — For anyone not comfortable with GitHub, report a site, contamination or a data error here.
   - name: เหตุฉุกเฉินด้านมลพิษ (Pollution emergency)
     url: https://www.pcd.go.th/
     about: เหตุฉุกเฉินโทร 191 / 1669 หรือ ร้องเรียนมลพิษ 1650 (จ.–ศ. 08.30–18.00) · โรงงาน 1564 · LINE @Traffyfondue (24 ชม.) — Emergencies 191 / 1669; pollution complaints 1650 (Mon–Fri); factories 1564; LINE @Traffyfondue (24 h).
