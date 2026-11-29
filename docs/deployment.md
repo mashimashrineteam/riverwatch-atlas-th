@@ -16,12 +16,14 @@ Cloudflare Pages limits each file to **25 MiB**. The largest file today is `tile
 ## Cloudflare Pages settings
 
 - Build command `npm run build`, output directory `dist`.
-- Environment variable `SITE_URL` = the site's address (e.g. `https://riverwatch-atlas-th.pages.dev`). It enables the
-  canonical link, link previews and `sitemap.xml` (see [getting started](getting-started.md#site-address-optional)).
+- The site lives at **https://riverwatchth.org/**. That address is the default `SITE_URL` in `vite.config.js`; set the
+  environment variable `SITE_URL` only to override it. It drives the canonical link, link previews and `sitemap.xml` (see [getting started](getting-started.md#site-address-optional)).
 - [`public/_headers`](../public/_headers) sets caching and security headers:
   - `/assets/*` and `/fonts/*`: cached for a year (file names change when the content changes)
   - `/data/*`: cached for an hour, then refreshed in the background, so data updates appear within about an hour
   - all pages: `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`
+- [`public/404.html`](../public/404.html): because it exists, Cloudflare Pages answers unknown paths with this page and
+  a real **404** status, instead of serving the map at every address (its single-page-app fallback).
 
 ## CI (GitHub Actions)
 
