@@ -38,6 +38,16 @@ const STRINGS = {
     news: 'ข่าว',
     subcategories: 'หมวดย่อย',
     sampled: 'แสดงบางส่วน',
+    aboutMapTitle: 'แผนที่นี้บอกอะไรได้บ้าง',
+    aboutMap:
+      'แผนที่นี้แสดง "เส้นทางที่อาจเป็นไปได้" ของการปนเปื้อน โดยนำแหล่งที่อาจก่อมลพิษ ทางน้ำ และพื้นที่ที่อาจได้รับผลกระทบมาวางซ้อนกัน การอยู่ใกล้กันบนแผนที่ไม่ได้แปลว่าเกิดการปนเปื้อนจริงหรือมีผู้กระทำผิด ค่าที่ตรวจวัดจริงมีเฉพาะในชั้นข้อมูลจุดตรวจวัด ดูแหล่งที่มาและข้อจำกัดของแต่ละชั้นข้อมูลได้ที่ "อ่านต่อ"',
+    source: 'ที่มา',
+    wqiNote: 'WQI ไม่ได้รวมค่าสารหนูและโลหะหนัก',
+    wqiNoteTitle: 'หมายเหตุเกี่ยวกับค่า WQI',
+    wqiNoteLong:
+      'แผนที่นี้มีการอ้างอิงค่าดัชนีคุณภาพน้ำ (WQI) ซึ่งใช้ประเมินคุณภาพน้ำผิวดินโดยรวม อย่างไรก็ตาม การคำนวณ WQI ไม่ได้ครอบคลุมการตรวจวัดสารหนู (Arsenic) โดยตรง ดังนั้น แม้แหล่งน้ำจะมีค่า WQI อยู่ในเกณฑ์ดี ก็ไม่ได้หมายความว่าจะปราศจากการปนเปื้อนของสารหนูหรือสารพิษชนิดอื่น ๆ',
+    loadingProgress: 'ความคืบหน้าการโหลด',
+    toggleLayer: '{action}: {name}',
     showing: 'กำลังแสดง',
     hiddenSub: 'ซ่อน {n} หมวด',
     nothingShown: 'ยังไม่ได้เลือกชั้นข้อมูล',
@@ -111,6 +121,16 @@ const STRINGS = {
     news: 'News',
     subcategories: 'Subcategories',
     sampled: 'sample',
+    aboutMapTitle: 'What this map can tell you',
+    aboutMap:
+      'This map shows possible contamination pathways by layering potential sources, waterways and places that could be affected. Being close together on the map does not mean contamination has happened or that anyone did something wrong. Only the monitoring layers show measured values. Each layer’s source and limits are under "Read more".',
+    source: 'Source',
+    wqiNote: 'WQI does not include arsenic or heavy metals.',
+    wqiNoteTitle: 'A note on WQI',
+    wqiNoteLong:
+      'This map uses the Water Quality Index (WQI) to assess overall surface water quality. However, WQI is not calculated from arsenic measurements. A river with a good WQI is therefore not necessarily free of arsenic or other toxic substances.',
+    loadingProgress: 'Loading progress',
+    toggleLayer: '{action}: {name}',
     showing: 'Now showing',
     hiddenSub: '{n} hidden',
     nothingShown: 'No layers selected',
